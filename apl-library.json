@@ -1,0 +1,20 @@
+{
+  "name": "hassette_wire",
+  "package": "hassette-wire",
+  "version": "1.0.0",
+  "title": "مكتبة hassette_wire — مكتبة hassette_wire للغة APL للغة APL",
+  "description": "مكتبة hassette_wire للغة APL. كلمات عربية للغة APL تلف حزمة hassette_wire.",
+  "entry": "hassette_wire_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hassette-wire"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hassette_wire"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hassette_wire"
+}
