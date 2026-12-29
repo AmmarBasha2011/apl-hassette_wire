@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة hassette_wire للغة APL
 
 مكتبة hassette_wire للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hassette_wire`.
